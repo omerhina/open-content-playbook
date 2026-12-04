@@ -1,5 +1,7 @@
 # Open Content Playbook
 
+![Open Content Playbook promotional poster](assets/open-content-playbook-poster.svg)
+
 A practical, adaptable system for researching, planning, scripting and reviewing short-form content for TikTok, Instagram Reels, YouTube Shorts and other platforms.
 
 ## What's included
